@@ -38,6 +38,8 @@ npm start
 
 El bot comenzará a funcionar y te notificará diariamente con la comida del día a las 10 a.m.
 
+Esto esta en revision
+
 ## Comandos
 - /start - Comienza a recibir notificaciones diarias de la comida a las 10 a.m.
 - /comida MM/DD - Consulta la comida para una fecha específica (formato MM/DD).
